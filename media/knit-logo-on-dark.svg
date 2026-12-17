@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="100" viewBox="0 0 356 100" role="img" aria-label="Knit">
+  <title>Knit</title>
+  <g id="mark">
+    <g id="retained-traces" fill="#FFFFFF">
+      <path d="M0 53V32L32 0H53V19H40L19 40V53Z"/>
+      <path transform="rotate(180 50 50)" d="M0 53V32L32 0H53V19H40L19 40V53Z"/>
+    </g>
+    <path id="selected-trace" fill="#66F8CE" fill-rule="evenodd" d="M0 100V84.8579L61.5053 23.3526A19 19 0 1 1 75.6474 37.4947L20 93.1421V100ZM71.75 19a8.25 8.25 0 1 0 16.5 0a8.25 8.25 0 1 0 -16.5 0Z"/>
+  </g>
+  <g id="wordmark" fill="#FFFFFF" transform="translate(124 8.25) scale(.86)">
+    <path id="K" d="M0 0H22V40L62 0H90L49 41L91 100H64L34 56L22 68V100H0Z"/>
+    <path id="n" transform="translate(97)" d="M0 25H20.5V35C25 27.5 33 23 44 23C61 23 71.5 34 71.5 52.5V100H50V56C50 46 45.5 41 36.5 41C27.5 41 21.5 47.5 21.5 58V100H0Z"/>
+    <path id="i" transform="translate(182.5)" d="M0 25H21.5V100H0ZM-1.35 4.5a12.1 12.1 0 1 0 24.2 0a12.1 12.1 0 1 0 -24.2 0Z"/>
+    <path id="t" transform="translate(214.5)" d="M0 25H13V6H34.5V25H55V42.5H34.5V75.5L41 82H55V100H32L13 81V42.5H0Z"/>
+  </g>
+</svg>
