@@ -3,9 +3,9 @@
   <img src="media/knit-logo-on-white.svg" alt="Knit" width="180">
 </picture>
 
-# Knit：懂电路的 PCB 设计智能体
+# Knit · AI PCB 布局布线
 
-[English](README.md) · [官网](https://knitpcb.com/) · [下载](https://knitpcb.com/download.html) · [视频](https://knitpcb.com/pcb-demo.html)
+[English](README.md) · [KnitPCB 官网](https://knitpcb.com/) · [下载](https://knitpcb.com/download.html) · [视频](https://knitpcb.com/pcb-demo.html)
 
 Knit 在 Altium Designer 和 Cadence Allegro 中调整布局与布线，在 OrCAD Capture 中编辑原理图。工程师沿用现有工程、器件库和设计规则。
 
@@ -33,7 +33,11 @@ Knit 在 Altium Designer 和 Cadence Allegro 中调整布局与布线，在 OrCA
 | [4G 双目摄像机主板，四层](cases/zh/dual-camera.md) | 7 小时 | 2 小时 | 1 小时 |
 | [64 通道电压 / 电流检测板，双层](cases/zh/64-channel-monitor.md) | 15 小时 | 6 小时 | 2 小时 |
 
-全程人工和人工收尾由工程师估算，Knit 用时为该次任务的实际运行时间。每个案例都写明了还需要人工完成的工作。
+全程人工和人工收尾由工程师估算，Knit 用时为该次任务的实际运行时间。
+
+以六层采集板为例，工程师移动并锁定 FPGA 后，Knit 重新摆放网口芯片和 ADC，再进行布线。飞线从 551 条减至 1 条。剩下的一条连接 U15 的 57 脚和 60 脚，属于 3V3_ADC 电源网络。高速线优化、接地覆铜和设计规则检查计入人工收尾。
+
+[AI PCB 选型指南](https://knitpcb.com/ai-pcb.html) · [下载三组工时及案例来源（CSV）](https://knitpcb.com/knitpcb-ai-pcb-trials.csv)
 
 ## 资料目录
 

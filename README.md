@@ -3,9 +3,9 @@
   <img src="media/knit-logo-on-white.svg" alt="Knit" width="180">
 </picture>
 
-# Knit: an AI agent for PCB design
+# Knit | AI PCB layout and routing
 
-[简体中文](README.zh-CN.md) · [Website](https://knitpcb.com/en/) · [Download](https://knitpcb.com/en/download.html) · [Video](https://youtu.be/-KCxW433rJo)
+[简体中文](README.zh-CN.md) · [KnitPCB website](https://knitpcb.com/en/) · [Download](https://knitpcb.com/en/download.html) · [Video](https://youtu.be/-KCxW433rJo)
 
 Knit places parts and routes traces in Altium Designer and Cadence Allegro, and edits schematics in OrCAD Capture. It works inside your own project, with your libraries and design rules.
 
@@ -33,7 +33,11 @@ Available features vary by tool and version. Typical boards have 1–8 layers, u
 | [4G dual-camera main board, 4 layers](cases/en/dual-camera.md) | 7 h | 2 h | 1 h |
 | [64-channel voltage and current monitor, 2 layers](cases/en/64-channel-monitor.md) | 15 h | 6 h | 2 h |
 
-Engineers estimated the manual and finishing times. Knit runtime was recorded during each task. Each case study lists what the engineer still had to do.
+Engineers estimated the manual and finishing times. Knit runtime was recorded during each task.
+
+On the six-layer board, the engineer moved the FPGA and locked it in place. Knit repositioned the Ethernet PHY and the ADC, then routed the board. Of 551 unrouted connections, one remained on 3V3_ADC between pins 57 and 60 of U15. The finishing estimate includes high-speed routing adjustments, ground pours and design rule checks.
+
+[AI PCB evaluation guide](https://knitpcb.com/en/ai-pcb.html) · [Download timings and sources for all three boards (CSV)](https://knitpcb.com/en/knitpcb-ai-pcb-trials.csv)
 
 ## Documentation
 
