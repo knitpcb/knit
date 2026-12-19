@@ -2,7 +2,7 @@
 
 [全部案例](README.md) · [English](../en/ethernet-daq.md) · [官网互动版](https://knitpcb.com/case-ethernet-daq.html)
 
-六层板，Altium Designer。
+这块六层采集板使用 Altium Designer 设计。[下载布线前后的两版工程（ZIP，7.4 MB）](https://github.com/knitpcb/pcb-case-01/raw/13f031a6876f62224030bab94ff842c947e75ba8/PCB-01-DAQ-AD.zip) · [工程说明和校验值](https://github.com/knitpcb/pcb-case-01)
 
 工程师移动 FPGA（U5）并固定位置。Knit 把以太网收发器 U1 放在网口和 U5 之间，将模数转换器 U15 对齐 RF1。布线后，全板飞线从 551 条减至 1 条。
 
@@ -37,6 +37,16 @@
 | 布线前 | 布线后 |
 | --- | --- |
 | ![U1 与 U5 之间的飞线](../../media/daq-rgmii-before.jpg) | ![U1 与 U5 之间的走线和过孔](../../media/daq-rgmii-after.jpg) |
+
+[逐条查看 12 条信号的引脚、网络名和过孔数](https://knitpcb.com/pcb-routing.html#rgmii-pins)。串联电阻两端各有一个网络名。以 RXD0 为例，U1 的 25 脚通过 `PHY_RXD0/RXDLY` 接到 R10，电阻另一端通过 `RGMII_RXD0` 接到 U5 的 T10 焊盘。
+
+## 在 AD 里找到最后一条飞线
+
+两版工程的布局相同，可以直接比较布线结果。分别打开 `01-before` 和 `02-after` 目录中的 `DAQ_1G_Ethernet.PcbDoc`。
+
+在布线后的文件中打开 **PCB Filter**，输入 `IsConnection And InNet('3V3_ADC')`，然后放大到 U15。
+
+57 脚和 60 脚同接 `3V3_ADC`，焊盘中心相距 1.5 mm。沿飞线直连会穿过 58 脚的 `ACLK_P` 和 59 脚的 `ACLK_N`。这对差分时钟焊盘正好位于两个供电脚之间。
 
 ## 还需人工完成的工作
 
