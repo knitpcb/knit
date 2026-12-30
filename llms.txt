@@ -1,0 +1,45 @@
+# KnitPCB
+
+> Knit is an AI agent for PCB layout and routing in Altium Designer and Cadence Allegro. Engineers place critical components and choose what stays fixed. Knit follows the connections in the schematic to position nearby parts and route nets using the project’s design rules.
+
+> KnitPCB 是 Knit 的官方网站。Knit 是懂电路的 AI PCB 设计智能体。工程师在 Altium Designer 或 Cadence Allegro 中指定关键器件的位置，Knit 按原理图连接和设计规则调整布局与布线。
+
+深圳七炎科技有限公司 · Shenzhen Qiyan Technology Co., Ltd.
+
+联系邮箱 / Email: business@knitpcb.com
+
+## 中文资料
+
+- [首页](https://knitpcb.cn/) — KnitPCB 是 AI PCB 设计智能体 Knit 的官网。Knit 可在 Altium Designer 和 Cadence Allegro 中调整器件布局和走线。查看工程师移动 FPGA 后的操作录屏、三块板的改版结果和工时。
+- [AI PCB 选型指南](https://knitpcb.cn/ai-pcb.html) — 用熟悉的工程评估 AI PCB 工具。查看 FPGA 周边布局实录、双 SIM 主板改版对照和检测板机械改版，下载三份工时与待办记录。
+- [器件布局](https://knitpcb.cn/pcb-layout.html) — 看工程师在 Altium Designer 中移动 FPGA 后，Knit 如何重排 PHY 和 ADC。另附 128 路布局复用的两版工程，拖动 CH24 测量焊盘铜面与板边的距离。
+- [PCB 布线](https://knitpcb.cn/pcb-routing.html) — 两版六层采集板均隐藏 GND 飞线。查看各网络的可见飞线数，对照 12 条 RGMII 信号，定位 ADC 供电连接并下载 AD 工程与网络数据。
+- [应用案例](https://knitpcb.cn/cases.html) — 对照千兆以太网采集板、双目摄像机和电压电流检测板的改版前后板图，查看每块板的设计约束、Knit 用时和人工收尾安排。
+- [千兆以太网数据采集板](https://knitpcb.cn/case-ethernet-daq.html) — 工程师移动 FPGA 后，Knit 重排 PHY 和 ADC。两版 PCB 均隐藏 GND 飞线，可见飞线从 551 条减至 1 条。下载工程核对 TXD0 走线与接地告警。
+- [4G 双目摄像机主板](https://knitpcb.cn/case-dual-sim-camera.html) — 对照 FXG52A 与 FXG52C 两版 AD 工程，查看第二路 SIM 接口和 J17 总线的变化。Knit 用于布局和大部分布线，运行 2 小时。
+- [电压电流检测板](https://knitpcb.cn/case-voltage-monitor.html) — 电压与电流检测板从 85 mm 缩窄至 47 mm。对照两版 Altium Designer 工程与 DXF 机械图，复核安装孔距为何增加 27 mm，以及端子和 ADC 的布局变化。
+- [案例工时对比](https://knitpcb.cn/pcb-design-time.html) — 比较三块 PCB 的全程人工估时、Knit 实际用时和人工收尾估时。下载空白试用记录表，在同一工程里对照飞线、短路、间距冲突和实际工时。
+- [操作视频](https://knitpcb.cn/pcb-demo.html) — 观看 1 分 27 秒的产品视频，按时间点跳转至采集板布线、FPGA 周边布局、双 SIM、Room 分组、检测板改版、丝印整理和 DMC 复用。
+- [软件兼容性](https://knitpcb.cn/compatibility.html) — 查看 Knit 支持的 Altium Designer、Cadence Allegro 和 OrCAD Capture 版本，核对 Windows 平台、板层数、器件数和引脚数，并了解试用前需要确认的操作。
+- [使用问答](https://knitpcb.cn/faq.html) — Knit 在 Altium Designer 和 Cadence Allegro 中调整 PCB 布局和布线。以移动 FPGA 为例，了解怎样限定改动范围、在工程副本里试做、撤销修改和检查ADC 供电。
+- [内测公告](https://knitpcb.cn/beta.html) — Knit 第一阶段内测已结束。第二阶段内测现接受预登记，申请入口位于官网首页底部。
+- [下载与校验](https://knitpcb.cn/download.html) — 从 Knit 官网下载 Windows 64 位安装包，查看版本、文件大小和 SHA-256 校验值。
+- [隐私政策](https://knitpcb.cn/privacy.html) — 了解七炎科技如何收集、使用和保护个人信息，以及您如何行使相关权利并联系我们。
+
+## English resources
+
+- [Home](https://knitpcb.ai/en/) — Knit is an AI agent for PCB design in Altium Designer and Cadence Allegro. See how it uses your schematic to place components and route connections.
+- [AI PCB guide](https://knitpcb.ai/en/ai-pcb.html) — Evaluate AI PCB layout and routing on a board you know. Inspect a six-layer routing example, download three Knit case records and estimate the work left to finish.
+- [Component placement](https://knitpcb.ai/en/pcb-layout.html) — See how Knit repositions a PHY and ADC in Altium Designer. Download a second project with 128 channels and measure pad clearance at the board edge.
+- [PCB routing](https://knitpcb.ai/en/pcb-routing.html) — Compare visible airwires across 235 nets on a six-layer Altium board. Both files hide GND airwires. Download the projects and CSVs for a closer look.
+- [Case studies](https://knitpcb.ai/en/cases.html) — Compare layout and routing changes on an Ethernet acquisition board, a dual-camera board and a voltage and current monitor. See time estimates and remaining work for each board.
+- [Ethernet DAQ board](https://knitpcb.ai/en/case-ethernet-daq.html) — Knit repositioned the PHY and ADC after the FPGA moved. With GND hidden in both PCB files, visible airwires fell from 551 to one. Inspect TXD0 and the ground warnings in Altium Designer.
+- [Dual-camera board](https://knitpcb.ai/en/case-dual-sim-camera.html) — Compare FXG52A and FXG52C in Altium Designer. Inspect the second SIM interface and the bus change at J17. The two-hour Knit run covered placement and most routing.
+- [Voltage and current monitor](https://knitpcb.ai/en/case-voltage-monitor.html) — See how a voltage and current monitor fits a 47 mm board outline. Download both Altium projects and the DXF to check why the mounting holes are 27 mm farther apart.
+- [Design time comparison](https://knitpcb.ai/en/pcb-design-time.html) — Compare manual estimates, Knit run times and finishing work on three PCBs. Download a blank worksheet to track open connections, DRC violations and time on your own board.
+- [Product video](https://knitpcb.ai/en/pcb-demo.html) — Watch a 1:27 PCB design demo with seven chapters, including FPGA placement, six-layer routing, Room placement, silkscreen cleanup and channel layout reuse.
+- [Compatibility](https://knitpcb.ai/en/compatibility.html) — Check the EDA versions listed for Knit, the 64-bit Windows installer and the reference board sizes. Learn what to confirm before testing a task in your own project.
+- [FAQ](https://knitpcb.ai/en/faq.html) — See how Knit edits a PCB in Altium Designer or Cadence Allegro. Learn how to keep an FPGA in place, work on a copy, undo changes and check visible airwires.
+- [Beta update](https://knitpcb.ai/en/beta.html) — Our first beta has ended. To apply for Phase 2, use the registration link at the bottom of the Knit homepage.
+- [Download and verify](https://knitpcb.ai/en/download.html) — Download Knit for 64-bit Windows and check the version, file size and SHA-256 checksum.
+- [Privacy policy](https://knitpcb.ai/en/privacy.html) — Learn how Shenzhen Qiyan Technology collects, uses and protects personal information, how to exercise your rights and how to contact us.
