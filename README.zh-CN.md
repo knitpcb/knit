@@ -5,13 +5,15 @@
 
 # Knit · AI PCB 布局布线
 
-[English](README.md) · [KnitPCB 官网](https://knitpcb.com/) · [下载](https://knitpcb.com/download.html) · [视频](https://knitpcb.com/pcb-demo.html)
+[English](README.md) · [下载](https://knitpcb.cn/download.html) · [视频](https://knitpcb.cn/pcb-demo.html)
+
+[knitpcb.com](https://knitpcb.com/)（主站） · [knitpcb.cn](https://knitpcb.cn/)（国内） · [knitpcb.ai](https://knitpcb.ai/en/)（海外）
 
 Knit 在 Altium Designer 和 Cadence Allegro 中调整布局与布线，在 OrCAD Capture 中编辑原理图。工程师沿用现有工程、器件库和设计规则。
 
 先确定关键器件的位置，再用文字、语音、参考图或板上标注说明要改什么。Knit 按原理图找出相连的器件，完成布局和布线，再从工程中读回结果，供工程师核对。
 
-[![六层采集板布线前后对照](media/video-zh.jpg)](https://knitpcb.com/pcb-demo.html)
+[![六层采集板布线前后对照](media/video-zh.jpg)](https://knitpcb.cn/pcb-demo.html)
 
 *点击观看 1 分 27 秒的产品视频。[分段说明](docs/zh/video-chapters.md)列出了每一段的内容。*
 
@@ -37,7 +39,7 @@ Knit 在 Altium Designer 和 Cadence Allegro 中调整布局与布线，在 OrCA
 
 以六层采集板为例，工程师移动并锁定 FPGA 后，Knit 重新摆放网口芯片和 ADC，再进行布线。飞线从 551 条减至 1 条。剩下的一条连接 U15 的 57 脚和 60 脚，属于 3V3_ADC 电源网络。高速线优化、接地覆铜和设计规则检查计入人工收尾。
 
-[AI PCB 选型指南](https://knitpcb.com/ai-pcb.html) · [下载三组工时及案例来源（CSV）](https://knitpcb.com/knitpcb-ai-pcb-trials.csv)
+[AI PCB 选型指南](https://knitpcb.cn/ai-pcb.html) · [下载三组工时及案例来源（CSV）](https://knitpcb.cn/knitpcb-ai-pcb-trials.csv)
 
 ## 资料目录
 
@@ -49,7 +51,7 @@ Knit 在 Altium Designer 和 Cadence Allegro 中调整布局与布线，在 OrCA
 
 ## 免费试用
 
-每家企业可申请一个免费试用账户，[在官网申请](https://knitpcb.com/#trial)。
+每家企业可申请一个免费试用账户，[预登记第二阶段内测](https://knitpcb.cn/beta-phase2.html)。
 
 ## 关于这个仓库
 

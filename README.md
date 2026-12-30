@@ -5,7 +5,9 @@
 
 # Knit | AI PCB layout and routing
 
-[简体中文](README.zh-CN.md) · [KnitPCB website](https://knitpcb.com/en/) · [Download](https://knitpcb.com/en/download.html) · [Video](https://youtu.be/-KCxW433rJo)
+[简体中文](README.zh-CN.md) · [Download](https://knitpcb.ai/en/download.html) · [Video](https://youtu.be/-KCxW433rJo)
+
+[knitpcb.com](https://knitpcb.com/en/) (main) · [knitpcb.ai](https://knitpcb.ai/en/) (international) · [knitpcb.cn](https://knitpcb.cn/) (China)
 
 Knit places parts and routes traces in Altium Designer and Cadence Allegro, and edits schematics in OrCAD Capture. It works inside your own project, with your libraries and design rules.
 
@@ -37,7 +39,7 @@ Engineers estimated the manual and finishing times. Knit runtime was recorded du
 
 On the six-layer board, the engineer moved the FPGA and locked it in place. Knit repositioned the Ethernet PHY and the ADC, then routed the board. Of 551 unrouted connections, one remained on 3V3_ADC between pins 57 and 60 of U15. The finishing estimate includes high-speed routing adjustments, ground pours and design rule checks.
 
-[AI PCB evaluation guide](https://knitpcb.com/en/ai-pcb.html) · [Download timings and sources for all three boards (CSV)](https://knitpcb.com/en/knitpcb-ai-pcb-trials.csv)
+[AI PCB evaluation guide](https://knitpcb.ai/en/ai-pcb.html) · [Download timings and sources for all three boards (CSV)](https://knitpcb.ai/en/knitpcb-ai-pcb-trials.csv)
 
 ## Documentation
 
@@ -49,7 +51,7 @@ On the six-layer board, the engineer moved the FPGA and locked it in place. Knit
 
 ## Free trial
 
-Each company can request one free trial account. [Request a trial](https://knitpcb.com/en/#trial) on the website.
+Each company can request one free trial account. [Apply for Phase 2](https://knitpcb.ai/en/beta-phase2.html) on the website.
 
 ## About this repository
 
